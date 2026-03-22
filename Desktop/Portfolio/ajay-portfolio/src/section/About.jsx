@@ -108,7 +108,7 @@ return txt
 
 return (
 
-<section className="py-24 bg-[#020617] text-white">
+<section id ="about" className="py-24 bg-[#020617] text-white">
 
 <div className="max-w-7xl mx-auto px-6">
 

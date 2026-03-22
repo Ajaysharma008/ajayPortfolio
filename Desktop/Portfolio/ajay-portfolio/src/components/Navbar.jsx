@@ -77,6 +77,7 @@ export default function Navbar() {
             onClick={() => scrollToSection("home")}
             className="cursor-pointer text-xl font-bold text-gray-800 dark:text-gray-200"
           >
+            
             Ajay
             <span className="bg-gradient-to-r from-sky-400 to-cyan-300 bg-clip-text text-transparent">
              Sharma
