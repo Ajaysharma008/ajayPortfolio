@@ -74,7 +74,7 @@ export default function Education() {
         />
       ))}
 
-      <audio ref={stepSound} src="/step.mp3" preload="auto" />
+      <audio ref={stepSound} src="/assets/sounds/step.mp3" preload="auto" />
 
       <div className="max-w-5xl mx-auto px-6 relative z-10">
 

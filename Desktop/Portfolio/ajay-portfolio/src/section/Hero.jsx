@@ -2,6 +2,7 @@ import { motion, useMotionValue, useTransform } from "framer-motion";
 import { Github, Linkedin, Mail } from "lucide-react";
 import { TypeAnimation } from "react-type-animation";
 import Button from "../components/Button";
+import profileImg from "../assets/images/profile.png";
 
 export default function Hero() {
 
@@ -174,7 +175,7 @@ export default function Hero() {
               onMouseMove={handleMouseMove}
               onMouseLeave={handleMouseLeave}
               style={{ rotateX, rotateY }}
-              src="../src/assets/images/profile.png"
+              src={profileImg}
               alt="hero"
               className="relative w-[280px] h-[280px]
               object-cover object-[center_35%]

@@ -57,7 +57,7 @@ export default function Navbar() {
   return (
     <>
       {/* 🔊 Click Sound */}
-      <audio ref={clickSound} src="/click.mp3" preload="auto" />
+      <audio ref={clickSound} src="/assets/sounds/click.mp3" preload="auto" />
 
       {/* ===== Scroll Progress ===== */}
       <div className="fixed top-0 left-0 w-full h-[3px] z-[60]">
