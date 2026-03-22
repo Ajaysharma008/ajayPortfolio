@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/* 🔵 Glow Spin */
+@keyframes spin-slow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spin-slow 10s linear infinite;
+}
+
+/* 🌈 Beam Move */
+@keyframes beamMove {
+  0% { transform: translateX(-50%) rotate(45deg); }
+  50% { transform: translateX(50%) rotate(45deg); }
+  100% { transform: translateX(-50%) rotate(45deg); }
+}
+.animate-beam {
+  animation: beamMove 6s ease-in-out infinite;
+}
+
+/* ✨ Floating Particles */
+@keyframes floatUp {
+  0% { transform: translateY(0px); opacity: 0.4; }
+  50% { transform: translateY(-20px); opacity: 1; }
+  100% { transform: translateY(0px); opacity: 0.4; }
+}
+.animate-float {
+  animation: floatUp 4s ease-in-out infinite;
+}
+
+.neon-text {
+  text-shadow: 0 0 6px rgba(56,189,248,0.7),
+               0 0 12px rgba(56,189,248,0.5);
+}
+
+
+/* footer */
+@keyframes floatUp {
+  0% { transform: translateY(0px); opacity: 0.4; }
+  50% { transform: translateY(-20px); opacity: 1; }
+  100% { transform: translateY(0px); opacity: 0.4; }
+}
+
+.animate-float {
+  animation: floatUp 5s ease-in-out infinite;
+}
+
+.neon-text {
+  text-shadow: 0 0 6px rgba(56,189,248,0.7),
+               0 0 12px rgba(56,189,248,0.5);
+}
+
+/* contact */
+
+@keyframes floatUp {
+  0% { transform: translateY(0px); opacity: 0.4; }
+  50% { transform: translateY(-20px); opacity: 1; }
+  100% { transform: translateY(0px); opacity: 0.4; }
+}
+
+.animate-float {
+  animation: floatUp 5s ease-in-out infinite;
+}
+
+.scrollbar-hide::-webkit-scrollbar{
+display:none;
+}
+
+.scrollbar-hide{
+-ms-overflow-style:none;
+scrollbar-width:none;
+}
